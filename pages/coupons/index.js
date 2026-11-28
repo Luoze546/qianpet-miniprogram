@@ -1,0 +1,1 @@
+const {request}=require('../../utils/request');Page({data:{coupons:[]},async onLoad(){this.setData({coupons:await request({url:'/coupons'}));},onUse(){wx.switchTab({url:'/pages/index/index'});}});

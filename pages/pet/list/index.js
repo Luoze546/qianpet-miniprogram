@@ -1,0 +1,1 @@
+const {request}=require('../../../utils/request');Page({data:{pets:[]},async onLoad(){this.setData({pets:await request({url:'/pets'}));},onAdd(){wx.navigateTo({url:'/pages/pet/edit/index'});},onEdit(e){wx.navigateTo({url:'/pages/pet/edit/index?id='+e.currentTarget.dataset.id});}});

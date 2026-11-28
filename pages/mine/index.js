@@ -1,0 +1,1 @@
+Page({data:{name:'宠物旅行家',avatar:'🐾',orders:5,couponCount:2,points:320},onLogin(){wx.navigateTo({url:'/pages/login/index'});},onGo(e){wx.navigateTo({url:e.currentTarget.dataset.url});}});

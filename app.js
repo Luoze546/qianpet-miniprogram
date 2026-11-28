@@ -1,6 +1,6 @@
 App({
   globalData: { userInfo: null },
   onLaunch() {
-    // 云开发初始化接入点；当前使用本地 mock。
+    // 本项目默认运行本地 mock；正式部署时在此初始化云开发。
   }
 });

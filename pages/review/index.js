@@ -1,0 +1,1 @@
+const {request}=require('../../utils/request');Page({data:{reviews:[],tags:['准时接送','状态透明','服务专业','沟通耐心']},async onLoad(){this.setData({reviews:await request({url:'/reviews'}));},onSubmit(){wx.showToast({title:'感谢您的评价',icon:'success'});},onTag(e){const tag=e.currentTarget.dataset.tag;this.setData({tags:this.data.tags.map(x=>x===tag?x+' ✓':x)});}});

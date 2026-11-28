@@ -1,0 +1,2 @@
+const {request}=require('../../../utils/request');
+Page({data:{orders:[],filtered:[],tabs:['全部','待支付','待接单','运输中','已完成','售后'],active:'全部'},async onLoad(){const orders=await request({url:'/orders'});this.setData({orders,filtered:orders});},onTab(e){const active=e.currentTarget.dataset.value;this.setData({active,filtered:active==='全部'?this.data.orders:this.data.orders.filter(x=>x.status===active)});}});
