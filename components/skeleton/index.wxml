@@ -1,0 +1,1 @@
+<view wx:if="{{loading}}" class="sk"><view class="skeleton block"></view><view class="skeleton line"></view><view class="skeleton line short"></view></view>

@@ -1,0 +1,1 @@
+Component({properties:{title:{type:String,value:''}},methods:{onBack(){const p=getCurrentPages();if(p.length>1)wx.navigateBack();else wx.switchTab({url:'/pages/index/index'});}}});

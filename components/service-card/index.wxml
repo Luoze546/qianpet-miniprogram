@@ -1,0 +1,1 @@
+<view class="service-card" bindtap="onTap"><text class="icon">{{item.icon}}</text><view class="name">{{item.name}}</view><view class="muted">{{item.tag}}</view><view class="gold">¥{{item.price}} 起</view></view>

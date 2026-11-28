@@ -1,0 +1,1 @@
+<view class="card" data-id="{{item.id}}" bindtap="onTap"><view class="row"><text>{{item.from}} → {{item.to}}</text><text class="pill">{{item.status}}</text></view><view class="muted">{{item.date}} · {{item.transportType}}</view><view class="row pet"><text>{{item.pet.avatar}} {{item.pet.name}}</text><text class="price">¥{{item.amount}}</text></view></view>

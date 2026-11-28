@@ -1,0 +1,1 @@
+function toast(page,text){page.setData({toastText:text,toastVisible:true});setTimeout(()=>page.setData({toastVisible:false}),1800)}function vibrate(){if(wx.vibrateShort)wx.vibrateShort({type:'light'})}module.exports={toast,vibrate};

@@ -1,0 +1,1 @@
+<view class="empty"><view class="pet-shape">◡</view><text>{{text}}</text></view>

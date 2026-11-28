@@ -1,0 +1,1 @@
+<view class="steps"><view wx:for="{{steps}}" wx:key="*this" class="step {{index<=current?'done':''}}"><text class="dot">{{index<current?'✓':index+1}}</text><text>{{item}}</text></view></view>

@@ -1,0 +1,1 @@
+.nav{height:88rpx;padding:0 24rpx;display:flex;align-items:center;justify-content:space-between;color:#0F1419}.back{width:64rpx;font-size:56rpx;line-height:1}.nav-title{font-size:30rpx;font-weight:600}.right{width:64rpx}

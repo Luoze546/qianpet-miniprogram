@@ -1,0 +1,1 @@
+Component({properties:{item:{type:Object,value:{}}},methods:{onTap(){wx.navigateTo({url:'/pages/order/detail/index?id='+this.data.item.id});}}});

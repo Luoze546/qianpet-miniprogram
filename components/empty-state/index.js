@@ -1,0 +1,1 @@
+Component({properties:{text:{type:String,value:'暂时没有内容'}}});

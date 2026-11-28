@@ -1,0 +1,1 @@
+.choice-list{display:grid;grid-template-columns:1fr 1fr;gap:18rpx;margin-top:18rpx}.service-row{display:flex;justify-content:space-between;padding:22rpx 0;border-bottom:1rpx solid rgba(0,0,0,.06)}.agreement{display:flex;gap:8rpx;align-items:center;margin-top:28rpx;font-size:24rpx}

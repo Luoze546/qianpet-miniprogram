@@ -1,0 +1,1 @@
+<view class="card row"><view><view class="muted">预估费用</view><view class="muted">基础运费 + 重量附加费</view></view><text class="price">¥{{amount}}</text></view>

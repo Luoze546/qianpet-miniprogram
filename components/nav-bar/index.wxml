@@ -1,0 +1,1 @@
+<view class="nav"><view class="back" bindtap="onBack">‹</view><view class="nav-title">{{title}}</view><view class="right"></view></view>

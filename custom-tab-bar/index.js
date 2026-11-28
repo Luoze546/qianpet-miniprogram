@@ -1,0 +1,1 @@
+Component({data:{selected:0,list:[{url:'/pages/index/index',text:'首页',icon:'⌂'},{url:'/pages/order/list/index',text:'订单',icon:'▤'},{url:'/pages/mine/index',text:'我的',icon:'◉'}]},methods:{onSelect(e){const {url,index}=e.currentTarget.dataset;this.setData({selected:index});wx.switchTab({url});}}});
